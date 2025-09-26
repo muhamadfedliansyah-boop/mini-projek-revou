@@ -1,0 +1,253 @@
+
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+    <meta name="color-scheme" content="light dark">
+    <title>M. Fedliansyah Ilham - Portfolio</title>
+    <style>
+        /* Container Utama */
+        .box1 {
+            box-shadow: 0 0 13px 0 rgba(0, 0, 0, 0.5);
+            border-radius: 15px;
+            width: 1000px;
+            height: 2493px;
+            margin: 55px auto;
+        }
+
+        /* Bagian Header Profil */
+        .box2 {
+            text-align: center;
+            background: radial-gradient(circle, rgba(42, 123, 155, 1) 0%, rgba(153, 224, 183, 1) 50%, rgba(195, 250, 215, 1) 97%, rgba(83, 237, 137, 0.79) 100%);
+            padding-bottom: 80px;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+
+        /* Foto Profil */
+        .box3 {
+            width: 150px;
+            border-radius: 35px;
+            border: 4px solid white;
+            margin: 55px auto 30px auto;
+        }
+
+        /* Nama */
+        .box4 {
+            text-align: center;
+            font-size: 50px;
+            color: white;
+            font-weight: 700;
+        }
+
+        /* Jabatan/Deskripsi Singkat */
+        .box5 {
+            font-size: 20px;
+            color: white;
+        }
+
+        /* Container Flex untuk "Perkenalan, Tujuan, & Skill" */
+        .box6 {
+            margin: 20px;
+            display: flex;
+            gap: 20px;
+        }
+
+        /* Perkenalan Singkat (Kolom Kiri) */
+        .box8 {
+            width: 50%;
+            background-color: rgb(111, 226, 111);
+            border-radius: 13px;
+            padding: 20px;
+        }
+
+        /* Judul "Perkenalan Singkat" */
+        .box9 {
+            padding-left: 30px;
+            font-size: 30px;
+            border-bottom: 3px solid;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        /* Isi Perkenalan Singkat */
+        .box10 {
+            margin-top: 10px;
+            padding-left: 30px;
+            font-size: 15px;
+        }
+
+        /* Tujuan & Cita-cita (Kolom Tengah) */
+        .box11 {
+            width: 50%;
+            background-color: aqua;
+            border-radius: 13px;
+            padding: 20px;
+        }
+
+        /* Judul "Tujuan & Cita-cita" */
+        .box12 {
+            font-size: 40px;
+            padding: 10px 0;
+            border-bottom: solid;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        /* Isi Tujuan & Cita-cita */
+        .box13 {
+            font-size: 15px;
+            padding: 15px 25px;
+        }
+
+        /* Judul Pengalaman/Organisasi */
+        .box14 {
+            font-size: 50px;
+            color: black;
+            font-weight: 700;
+            margin: 15px;
+            border-bottom: solid 3px rgba(0, 119, 128, 0.596);
+        }
+
+        /* Container Pengalaman/Organisasi */
+        .box15 {
+            margin-left: 20px;
+        }
+
+        /* Subjudul Pengalaman/Organisasi */
+        .box16 {
+            font-size: 25px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        /* Gambar Kegiatan/Piagam */
+        .kegiatan-img {
+            width: 300px;
+            height: 225px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-right: 10px;
+        }
+
+        /* Container Sertifikat & Penghargaan */
+        .boxpiagam {
+            display: flex;
+            gap: 10px;
+            width: 100%;
+            flex-wrap: wrap;
+            background-color: rgba(200, 224, 216, 0.801);
+            border: solid 1px;
+            border-radius: 20px;
+            padding: 10px;
+        }
+
+        /* Item Sertifikat/Piagam */
+        .boxpiagam .listPiagam {
+            width: calc(33.333% - 20px);
+            margin: 10px;
+            text-align: center;
+        }
+
+        /* Gambar Piagam */
+        .boxpiagam img {
+            width: 100%;
+            max-width: 300px;
+            height: 200px;
+            object-fit: contain;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+
+        /* Judul Piagam */
+        .textjudul {
+            font-size: 20px;
+            font-weight: 700;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box1">
+    <div class="box2">
+        <img src="foto.jpg" class="box3" alt="Foto Profil M.Fedliansyah Ilham">
+        <div class="box4">M.Fedliansyah ilham</div>
+        <div class="box5">Siswa SMK Wikrama Bogor | Peminat Web Development</div>
+    </div>
+
+    <div class="box6">
+        <div class="box8">
+            <div class="box9">PERKENALAN SINGKAT</div>
+            <div class="box10">
+                HALLO! Saya Fedli, lulusan SMPN 01 Cisarua (Rombel P4, Rayon Cisarua 3). Saya sangat tertarik pada bagaimana teknologi dan seni bisa digabungkan untuk menciptakan sesuatu yang bermanfaat.
+            </div>
+        </div>
+
+        <div class="box11">
+            <div class="box12">Tujuan & Cita-cita</div>
+            <div class="box13">
+                Tujuan saya saat ini adalah memahami dasar-dasar HTML, CSS, dan JAVAScript. Ke depannya, saya bercita-cita menjadi WEB Development profesional.
+            </div>
+        </div>
+
+        <div style="background-color: gold; width: 300px; border-radius: 10px; padding: 20px;">
+            <div style="text-align: center; font-size: 45px; border-bottom: solid; margin-bottom: 10px;">Skill</div>
+            <div>
+                <p><strong>HTML</strong></p>
+                <p><strong>CSS</strong></p>
+                <p><strong>JAVAScript</strong></p>
+                <p><strong>Publik Speaking</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <div class="box14">Pengalaman berorganisasi & kegiatan</div>
+
+        <div class="box15">
+            <div class="box16">Aktifitas OSIS (Organisasi Siswa Intra Sekolah)</div>
+            <div>
+                Menjabat sebagai Wakil Ketua OSIS memberi saya banyak pelajaran berharga tentang kepemimpinan, kerja sama tim, dan tanggung jawab. Saya terlibat aktif dalam merencanakan dan melaksanakan berbagai program sekolah, mulai dari kegiatan rutin 'Sabtu Bersih' hingga acara besar seperti perayaan Hari Kemerdekaan 17 Agustus, yang bahkan dihadiri oleh Bapak Camat Cisarua.
+            </div>
+            <div style="margin-top: 25px;">
+                <img src="kegiatanosis-sabtubersih.jpg" class="kegiatan-img" alt="Kegiatan OSIS - Sabtu Bersih">
+                <img src="upaca17agustus%20kegiatan%20osis%20dengan%20camat%20cisarua.jpg" class="kegiatan-img" alt="Upacara 17 Agustus dengan Camat Cisarua">
+                <img src="upaca17agustus%20kegiatan%20osis.jpg" class="kegiatan-img" alt="Upacara 17 Agustus Kegiatan OSIS">
+            </div>
+        </div>
+
+        <div style="margin: 30px;">
+            <div style="font-size: 30px; font-weight: 700; margin-bottom: 5px;">Aktifitas Pramuka</div>
+            <div>
+                Pramuka adalah tempat saya menempa kedisiplinan, kemandirian, dan keterampilan bertahan hidup. Saya aktif mengikuti berbagai kegiatan, mulai dari demonstrasi untuk Masa Pengenalan Lingkungan Sekolah (MPLS), mengikuti lomba tingkat kwartir seperti "GYARSIKA", hingga akhirnya mencapai tingkat tertinggi penggalang yaitu 'Pramuka Garuda'. Momen pelantikan adalah salah satu momen paling membanggakan bagi saya.
+            </div>
+            <div style="margin-top: 25px;">
+                <img src="demo%20mos%20pramuka.jpg" class="kegiatan-img" alt="Demo MOS Pramuka">
+                <img src="kegiatanpramuka-lomba-gyarsika.jpg" class="kegiatan-img" alt="Kegiatan Pramuka Lomba GYARSIKA">
+                <img src="pelantikan-garuda-pramuka.jpg" class="kegiatan-img" alt="Pelantikan Pramuka Garuda">
+            </div>
+        </div>
+
+        <div style="margin: 30px;">
+            <div style="border-bottom: solid 3px rgba(0, 0, 255, 0.466); font-size: 60px; font-weight: 700; color: rgb(23, 85, 85); margin-bottom: 10px;">Sertifikat & penghargaan</div>
+            <div>Berikut adalah beberapa piagam dan sertifikat sebagai bukti partisipasi dan pencapaian saya selama ini. Setiap lembarannya memiliki cerita dan kenangan tersendiri.</div>
+
+            <div class="boxpiagam">
+                <div class="listPiagam">
+                    <img src="piagamgebyarpramuka.jpg" alt="Piagam Gebyar Pramuka">
+                    <h5 class="textjudul">Piagam Gebyar Pramuka</h5>
+                    <p>Bukti berpartisipasi dalam kegiatan pramuka</p>
+                </div>
+
+                <div class="listPiagam">
+                    <img src="piagampramukagaruda.jpg" alt="Piagam Pramuka Garuda">
+                    <h5 class="textjudul">Piagam Pramuka Garuda</h5>
+                    <p>Tanda pencapaian tertinggi dalam golongan Pramuka penggalang</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
